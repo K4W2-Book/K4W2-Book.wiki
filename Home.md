@@ -1,1 +1,1 @@
-Welcome to the K4W2-Book wiki!
+「KINECT for Windows SDKプログラミング」のサポートWikiです。
